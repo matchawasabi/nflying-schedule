@@ -3,25 +3,21 @@
   "updated_label": "2026-11-24 18:17 北京时间",
   "changes": [
     {
-      "id": "2026-12-19-taipei-fs",
-      "kind": "new",
-      "text": "新增12/19 19:00 台北线下签售会。"
+      "id": "2026-12-01-whosfan-vc",
+      "kind": "changed",
+      "text": "12/1 第一场签售确认北京时间18:00"
     },
     {
-      "id": "2026-12-12-kingdom",
+      "id": "2026-12-01-whosfan-fs",
       "kind": "changed",
-      "text": "2026-12-12 横滨场补充周边销售时间。"
-    },
-    {
-      "id": "2026-12-13-kingdom",
-      "kind": "changed",
-      "text": "2026-12-13 横滨场补充周边销售时间。"
+      "text": "12/1 第二场签售确认北京时间19:00"
     }
   ],
-  "changes_note": "部分核查：新增台北签售，补充横滨周边销售；其余旧记录保留。",
+  "changes_note": "部分核查：Whosfan Store 两场签售时间已确认，其余既有行程保留。",
   "unreadable_sources": [
-    "FNC 11月月历直读 Internal Error；11月至次年5月英文索引已查询，未取得完整月历",
-    "韩语逐月、逐日、签售店逐一及五成员逐项检索未完成；Weverse 未调用；X/Instagram 未配置"
+    "FNC 11月月历直读 Internal Error；2026年11月至2027年5月中英文组合索引查询未取得完整月历，未逐日核查",
+    "日本官网日程仅返回11月",
+    "五成员组合搜索未取得有效个人排期；逐人检索、其余七家签售平台、Weverse、YouTube 未完成；X/Instagram 未配置"
   ],
   "events": [
     {
@@ -622,39 +618,47 @@
     {
       "id": "2026-12-01-whosfan-fs",
       "date": "2026-12-01",
-      "time": "",
+      "time": "20:00",
       "tz": "KST",
-      "bj": "",
+      "bj": "19:00",
       "cat": "sign_offline",
-      "title": "9th Mini [Still] 发售纪念线下签售会（Whosfan Store）",
+      "title": "9th Mini [Still] 发售纪念线下签售会（Whosfan Store 第二场）",
       "short": "线下签售会",
       "ticket": "应募型（在 Whosfan Store 购买 [Still] Photobook Ver. 应募，18,600 韩元；商品页已显示售罄）",
       "status": "confirmed",
-      "note": "主办：Whosfan Store；具体时间和场地未公布；FNC 官网日历暂未列出",
+      "note": "主办：Whosfan Store；具体时间和场地未公布；FNC 官网日历暂未列出；具体场地仅通知中签者",
       "sources": [
         {
           "label": "Whosfan Store 活动页（12/1 线下签售）",
           "url": "https://whosfanstore.com/products/1201-%EB%8C%80%EB%A9%B4-%ED%8C%AC%EC%82%AC%EC%9D%B8%ED%9A%8C-%EC%97%94%ED%94%8C%EB%9D%BC%EC%9E%89-n-flying-9th-mini-album-still-photobook-ver"
+        },
+        {
+          "label": "Whosfan Store 官方中签公告",
+          "url": "https://whosfanstore.zendesk.com/hc/ko/articles/64737586646297"
         }
       ]
     },
     {
       "id": "2026-12-01-whosfan-vc",
       "date": "2026-12-01",
-      "time": "",
+      "time": "19:00",
       "tz": "KST",
-      "bj": "",
+      "bj": "18:00",
       "cat": "sign_online",
-      "title": "9th Mini [Still] 1:1 视频通话签售（Whosfan Store）",
+      "title": "9th Mini [Still] 1:1 视频通话签售（Whosfan Store 第一场）",
       "short": "1:1 视频签售",
-      "venue": "线上",
+      "venue": "线上（KakaoTalk）",
       "ticket": "应募型（在 Whosfan Store 购买 [Still] Photobook Ver. 应募，18,600 韩元；商品页已显示售罄）",
       "status": "confirmed",
-      "note": "主办：Whosfan Store；具体时间未公布；FNC 官网日历暂未列出",
+      "note": "主办：Whosfan Store；具体时间未公布；FNC 官网日历暂未列出；KakaoTalk 视频通话，11月30日预计个别通知",
       "sources": [
         {
           "label": "Whosfan Store 活动页（12/1 1:1 视频签售）",
           "url": "https://whosfanstore.com/products/1201-1-1-%EC%98%81%EC%83%81%ED%86%B5%ED%99%94-%ED%8C%AC%EC%82%AC%EC%9D%B8%ED%9A%8C-%EC%97%94%ED%94%8C%EB%9D%BC%EC%9E%89-n-flying-9th-mini-album-still-photobook-ver"
+        },
+        {
+          "label": "Whosfan Store 官方中签公告",
+          "url": "https://whosfanstore.zendesk.com/hc/ko/articles/64737586646297"
         }
       ]
     },
@@ -996,6 +1000,6 @@
       ]
     }
   ],
-  "last_run_at": "2026-11-28T15:04:25+08:00",
+  "last_run_at": "2026-11-29T15:03:09+08:00",
   "run_status": "partial"
 }
