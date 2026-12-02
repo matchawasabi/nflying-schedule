@@ -3,26 +3,31 @@
   "updated_label": "2026-11-24 18:17 北京时间",
   "changes": [
     {
-      "id": "2026-12-01-yizhiyu",
-      "kind": "new",
-      "text": "2026-12-01 22:00 [Still] 一直娱 1:1 视频通话签售"
-    },
-    {
       "id": "2026-12-02-vc",
-      "kind": "new",
-      "text": "2026-12-02 18:00 [Still] 1:1 视频通话签售"
+      "kind": "changed",
+      "text": "12月2日视频签售：补充主办 Apple Music Korea"
     },
     {
       "id": "2026-12-02-fs",
-      "kind": "new",
-      "text": "2026-12-02 19:00 [Still] 发售纪念线下签售会"
+      "kind": "changed",
+      "text": "12月2日线下签售：补充主办 Apple Music Korea"
+    },
+    {
+      "id": "2026-12-19-taipei-fs",
+      "kind": "changed",
+      "text": "12月19日台北签售：补充 K-MONSTAR 下单和填表要求、截止时差及中签通知时间"
+    },
+    {
+      "id": "2026-12-31-billboard-countdown",
+      "kind": "changed",
+      "text": "12月31日首尔跨年活动：补充整体时段及 KREAM 票务，乐队登台时间待公布"
     }
   ],
-  "changes_note": "部分核查：新增3场签售，保留既有行程及上次成功核查时间。",
+  "changes_note": "部分核查：补充4条既有行程的官方信息，无已确认新增或取消。保留全部既有行程和上次成功核查时间。",
   "unreadable_sources": [
-    "FNC 12月月历直读 Internal Error；2026年12月至2027年6月组合索引查询，未完成逐日覆盖",
-    "日本官网日程仅返回11月",
-    "五成员逐人检索、八家签售平台逐一核查、Weverse 未完成；X/Instagram 未配置"
+    "FNC 12月2日、19日、31日日视图成功；其他日期、远期月历、五成员及零售渠道未全面复核，本次不视为完整核查。",
+    "K-MONSTAR 台湾商品页成功（确认表单链接）；Google 表单短链接直读失败，未核实表单实时开放状态。",
+    "SEOULCon 页面仅返回 JavaScript 壳；跨年活动时段以 KREAM 售票页为准。X／Instagram 未配置。"
   ],
   "events": [
     {
@@ -707,11 +712,15 @@
       "venue": "线上",
       "ticket": "",
       "status": "confirmed",
-      "note": "FNC 官方搜索索引；主办及应募信息待核实",
+      "note": "主办：Apple Music Korea。报名已于11月28日22:59（北京时间；韩国时间23:59）截止。",
       "sources": [
         {
-          "label": "FNC 官方日历索引 12/2",
-          "url": "https://fncent.com/?admin_select_mc_id=&admin_select_mc_id_cate=&bid=schedule&day=02&m=bbs&mod=list&month=12&r=NFLYING&year=2026"
+          "label": "FNC 官方日历 12/2",
+          "url": "https://www.fncent.com/?admin_select_mc_id=&admin_select_mc_id_cate=&bid=schedule&day=02&m=bbs&mod=list&month=12&r=NFLYING&year=2026"
+        },
+        {
+          "label": "Apple Music Korea 官方活动公告",
+          "url": "https://www.applemusic.co.kr/board/board.html?code=applemusic_board2&num1=996447"
         }
       ]
     },
@@ -726,11 +735,15 @@
       "short": "线下签售会",
       "ticket": "",
       "status": "confirmed",
-      "note": "FNC 官方搜索索引；主办及应募信息待核实",
+      "note": "主办：Apple Music Korea。报名已于11月28日22:59（北京时间；韩国时间23:59）截止。线下场地未核实。",
       "sources": [
         {
-          "label": "FNC 官方日历索引 12/2",
-          "url": "https://fncent.com/?admin_select_mc_id=&admin_select_mc_id_cate=&bid=schedule&day=02&m=bbs&mod=list&month=12&r=NFLYING&year=2026"
+          "label": "FNC 官方日历 12/2",
+          "url": "https://www.fncent.com/?admin_select_mc_id=&admin_select_mc_id_cate=&bid=schedule&day=02&m=bbs&mod=list&month=12&r=NFLYING&year=2026"
+        },
+        {
+          "label": "Apple Music Korea 官方活动公告",
+          "url": "https://www.applemusic.co.kr/board/board.html?code=applemusic_board2&num1=996447"
         }
       ]
     },
@@ -830,13 +843,29 @@
       "title": "9th Mini [Still] 发售纪念线下签售会（台北）",
       "short": "台北线下签售",
       "city": "台北",
-      "ticket": "",
+      "ticket": "K-MONSTAR 台湾站，应募专辑 NT$650。下单后须在应募期间内另填 Google 报名表。",
       "status": "confirmed",
-      "note": "FNC 官方搜索索引确认；具体场地及应募信息待核实。",
+      "note": "主办中文及韩文公告写12月2日23:59（台北／北京时间），英文公告写韩国时间23:59，即台北／北京时间22:59。稳妥起见，建议在22:59前完成下单和填表。12月4日17:00（台北／北京时间）后个别通知中签者。具体场地及实时库存未核实。",
       "sources": [
         {
-          "label": "FNC 官方日历搜索索引 12/19",
-          "url": "https://fncent.com/?admin_select_mc_id=&admin_select_mc_id_cate=&bid=schedule&day=19&m=bbs&mod=list&month=12&r=&year=2026"
+          "label": "FNC 官方日历 12/19",
+          "url": "https://www.fncent.com/?admin_select_mc_id=&admin_select_mc_id_cate=&bid=schedule&day=19&m=bbs&mod=list&month=12&r=NFLYING&year=2026"
+        },
+        {
+          "label": "K-MONSTAR 台湾官方应募页",
+          "url": "https://www.kmonstar.com.tw/products/%E6%87%89%E5%8B%9F-261219-nflying-9th-mini-album-still-%E5%B0%88%E8%BC%AF%E7%99%BC%E8%A1%8C%E7%B4%80%E5%BF%B5%E7%B0%BD%E5%90%8D%E6%9C%83-in-taipei"
+        },
+        {
+          "label": "K-MONSTAR 指定报名表",
+          "url": "https://forms.gle/BN2dt6DG7jp9DGG16"
+        },
+        {
+          "label": "K-MONSTAR 中文公告",
+          "url": "https://x.com/KMONSTAR_GLOBAL/status/2125831939449933911"
+        },
+        {
+          "label": "K-MONSTAR 英文公告",
+          "url": "https://x.com/KMONSTAR_GLOBAL/status/2125831950707642639"
         }
       ]
     },
@@ -954,13 +983,21 @@
       "short": "Billboard 跨年夜",
       "city": "首尔",
       "venue": "DDP 아트홀 1관（首尔）",
-      "ticket": "",
+      "ticket": "KREAM：₩77,000（站席）；11月16日13:00（北京时间；韩国时间14:00）开售，截止时间未核实。",
       "status": "confirmed",
-      "note": "FNC 官网日历已列出，具体时间未公布",
+      "note": "活动于12月31日18:00至次日02:00（北京时间；韩国时间19:00至03:00）举行。该时间为活动整体时段，N.Flying 单独登台时间未公布。",
       "sources": [
         {
-          "label": "FNC 官网日历 12/31",
-          "url": "https://www.fncent.com/?m=bbs&bid=schedule&mod=list&r=NFLYING&year=2026&month=12&day=31"
+          "label": "FNC 官方日历 12/31",
+          "url": "https://www.fncent.com/?admin_select_mc_id=&admin_select_mc_id_cate=&bid=schedule&day=31&m=bbs&mod=list&month=12&r=NFLYING&year=2026"
+        },
+        {
+          "label": "KREAM 官方售票页",
+          "url": "https://kream.co.kr/products/1171262"
+        },
+        {
+          "label": "SEOULCon 官方活动页",
+          "url": "https://seoul-con.com/en/day3/163"
         }
       ]
     },
@@ -1072,6 +1109,6 @@
       ]
     }
   ],
-  "last_run_at": "2026-12-01T14:57:25+08:00",
+  "last_run_at": "2026-12-02T19:29:43+08:00",
   "run_status": "partial"
 }
