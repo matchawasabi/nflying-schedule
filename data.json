@@ -1,12 +1,19 @@
 {
   "updated": "2026-11-24T18:17:40+08:00",
   "updated_label": "2026-11-24 18:17 北京时间",
-  "changes": [],
-  "changes_note": "部分核查：已复核12月澳门、横滨、台北签售及其他有标记日期；拍立得线索尚未取得独立官方证据，保留原行程。",
+  "changes": [
+    {
+      "id": "2026-12-19-taipei-polaroid",
+      "kind": "new",
+      "text": "12月19日台北新增 1:1 拍立得合照抽选：签售后举行，另下单和填表，建议12月9日22:59（北京时间）前完成。"
+    }
+  ],
+  "changes_note": "部分核查：补录台北 1:1 拍立得合照活动，保留其他行程与上次完整核查时间。",
   "unreadable_sources": [
     "FNC默认月历 Internal Error；12月日视图回退成功，1月网格已读取；2—6月索引查询未取得具体证据，远期逐日未完成。",
     "K-MONSTAR 中文、英文公告、商品短链及表单均返回 Internal Error；粉丝转载同源，拍立得待核实。",
-    "日本官网12月日程未列具体活动；个人、零售、Weverse、YouTube未全面核查；X、Instagram未配置。"
+    "日本官网12月日程未列具体活动；个人、零售、Weverse、YouTube未全面核查；X、Instagram未配置。",
+    "K-MONSTAR 合照活动已证实；未核实实时库存、表单是否仍收件、确切开场时间及场地。"
   ],
   "events": [
     {
@@ -849,6 +856,42 @@
       ]
     },
     {
+      "id": "2026-12-19-taipei-polaroid",
+      "date": "2026-12-19",
+      "time": "",
+      "tz": "当地",
+      "bj": "",
+      "cat": "other",
+      "title": "[Still] 1:1 拍立得合照活动（台北）",
+      "short": "台北 1:1 拍立得合照",
+      "city": "台北",
+      "ticket": "另行抽选：K-MONSTAR 台湾站应募专辑 NT$650。下单后须另填合照专用 Google 报名表，签售报名不能代替合照报名。",
+      "status": "confirmed",
+      "note": "签售结束后举行，确切时间和场地未公布。主办中文与韩文公告写12月9日23:59（台北／北京时间），英文公告写韩国时间23:59，即台北／北京时间22:59。建议在12月9日22:59前完成下单及填表。12月11日17:00（台北／北京时间）后个别通知中签者。实时库存和表单开放状态未核实。",
+      "sources": [
+        {
+          "label": "K-MONSTAR 台湾合照应募页",
+          "url": "https://www.kmonstar.com.tw/products/%E6%87%89%E5%8B%9F-261219-nflying-9th-mini-album-still-11%E6%8B%8D%E7%AB%8B%E5%BE%97%E5%90%88%E7%85%A7%E6%B4%BB%E5%8B%95-in-taipei"
+        },
+        {
+          "label": "合照专用报名表",
+          "url": "https://forms.gle/62N6K1hDxyvdxb4D7"
+        },
+        {
+          "label": "K-MONSTAR 中文公告",
+          "url": "https://x.com/KMONSTAR_GLOBAL/status/2128368723241340961"
+        },
+        {
+          "label": "K-MONSTAR 英文公告",
+          "url": "https://x.com/KMONSTAR_GLOBAL/status/2128368733626458478"
+        },
+        {
+          "label": "N.Flying 官方账号转发（公开索引）",
+          "url": "https://teapawt.org/NFlyingofficial"
+        }
+      ]
+    },
+    {
       "id": "2026-12-23-sg2027-ship",
       "date": "2026-12-23",
       "time": "",
@@ -1088,6 +1131,6 @@
       ]
     }
   ],
-  "last_run_at": "2026-12-05T14:59:22+08:00",
+  "last_run_at": "2026-12-05T19:24:34+08:00",
   "run_status": "partial"
 }
