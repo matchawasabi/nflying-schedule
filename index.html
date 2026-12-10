@@ -334,16 +334,25 @@ M724 77C724 76 724 76 724 74C724 73 725 72 725 71C725 71 726 70 726 69C726 68 72
   <footer id="foot"></footer>
 </div>
 
-<script id="nf-data" type="application/json">
-{
+<script id="nf-data" type="application/json">{
   "updated": "2026-11-24T18:17:40+08:00",
   "updated_label": "2026-11-24 18:17 北京时间",
-  "changes": [],
-  "changes_note": "部分核查：已复核范围内无已证实新增、变更或取消；台北合照为既有行程，今日22:59保守截止。",
+  "changes": [
+    {
+      "id": "2026-12-14-snowball-release",
+      "kind": "new",
+      "text": "2026-12-14 N.Flying Winter Special Single [스노우볼] 发行"
+    },
+    {
+      "id": "2027-01-31-first-music-station",
+      "kind": "new",
+      "text": "2027-01-31 2027 FIRST MUSIC STATION"
+    }
+  ],
+  "changes_note": "部分核查：新增冬季特别单曲及 FIRST MUSIC STATION；保留既有记录。",
   "unreadable_sources": [
-    "FNC 默认12月月历入口 Internal Error；带日期入口成功，复核12、13、19、24、25、26、31日及1月月历。",
-    "远期月份、成员个人、签售渠道尚未完整核查。",
-    "台北合照报名表直读 Internal Error；实时库存未核实。",
+    "FNC 默认12月入口及2027年5、6月月历直读 Internal Error；12月至4月备用入口成功。",
+    "成员个人、签售渠道、远期索引尚未完整核查。",
     "X／Instagram 常规追踪未配置。"
   ],
   "events": [
@@ -1159,6 +1168,30 @@ M724 77C724 76 724 76 724 74C724 73 725 72 725 71C725 71 726 70 726 69C726 68 72
       "note": "场外周边销售北京时间09:00–14:00，仅现金，无票亦可购买，演出结束后不售。 有效 N.Fia JAPAN 会员可在场外粉丝俱乐部展位（北京时间 09:00–14:00）用手机扫描现场二维码，每账号每天抽一次。N.Flying 每天抽 10 人参加散场后的见面会；中奖者须开演前到展位由工作人员兑换，不要自行按兑换键。无演出门票也可到场外展位；粉丝信收至开演前。"
     },
     {
+      "id": "2026-12-14-snowball-release",
+      "date": "2026-12-14",
+      "time": "18:00",
+      "tz": "KST",
+      "bj": "17:00",
+      "cat": "release",
+      "title": "N.Flying Winter Special Single [스노우볼] 发行",
+      "short": "冬季特别单曲 Snowball",
+      "city": "线上",
+      "ticket": "",
+      "status": "confirmed",
+      "note": "冬季特别单曲，韩国时间18:00发行。",
+      "sources": [
+        {
+          "label": "FNC 官方日历",
+          "url": "https://fncent.com/?admin_select_mc_id=&admin_select_mc_id_cate=&bid=schedule&day=14&m=bbs&mod=list&month=12&r=NFLYING&year=2026"
+        },
+        {
+          "label": "Joynews24",
+          "url": "https://www.joynews24.com/view/2034873"
+        }
+      ]
+    },
+    {
       "id": "2026-12-19-taipei-fs",
       "date": "2026-12-19",
       "time": "19:00",
@@ -1419,6 +1452,31 @@ M724 77C724 76 724 76 724 74C724 73 725 72 725 71C725 71 726 70 726 69C726 68 72
       "city": "雅加达"
     },
     {
+      "id": "2027-01-31-first-music-station",
+      "date": "2027-01-31",
+      "time": "",
+      "tz": "KST",
+      "bj": "",
+      "cat": "joint",
+      "title": "2027 FIRST MUSIC STATION",
+      "short": "FIRST MUSIC STATION",
+      "city": "高阳",
+      "venue": "KINTEX",
+      "ticket": "NOL：单日票115,000韩元，双日票165,000韩元；库存未核实。",
+      "status": "confirmed",
+      "note": "FNC 确认1月31日参加，具体登台时间未公布。",
+      "sources": [
+        {
+          "label": "FNC 官方日历",
+          "url": "https://fncent.com/?admin_select_mc_id=&admin_select_mc_id_cate=&bid=schedule&day=31&m=bbs&mod=list&month=01&r=NFLYING&year=2027"
+        },
+        {
+          "label": "NOL 官方售票",
+          "url": "https://nol.yanolja.com/ticket/products/26016908"
+        }
+      ]
+    },
+    {
       "id": "2027-03-06-sg2027-vc",
       "date": "2027-03-06",
       "time": "15:00",
@@ -1470,7 +1528,7 @@ M724 77C724 76 724 76 724 74C724 73 725 72 725 71C725 71 726 70 726 69C726 68 72
       ]
     }
   ],
-  "last_run_at": "2026-12-09T15:02:30+08:00",
+  "last_run_at": "2026-12-10T14:56:45+08:00",
   "run_status": "partial"
 }
 </script>
