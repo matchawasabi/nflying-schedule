@@ -337,11 +337,22 @@ M724 77C724 76 724 76 724 74C724 73 725 72 725 71C725 71 726 70 726 69C726 68 72
 <script id="nf-data" type="application/json">{
   "updated": "2026-11-24T18:17:40+08:00",
   "updated_label": "2026-11-24 18:17 北京时间",
-  "changes": [],
-  "changes_note": "部分核查：已复核范围内无已证实行程新增、变更或取消；补充横滨现场餐饮信息。",
+  "changes": [
+    {
+      "id": "2027-01-16-first-track-lucy-busan",
+      "kind": "new",
+      "text": "2027-01-16 釜山 First Track LUCY & N.Flying"
+    },
+    {
+      "id": "2027-01-17-first-track-redoor-busan",
+      "kind": "new",
+      "text": "2027-01-17 釜山 First Track Redoor & N.Flying"
+    }
+  ],
+  "changes_note": "部分核查：新增釜山 First Track 两场联合公演；保留既有记录。",
   "unreadable_sources": [
-    "FNC 默认12月入口 Internal Error，备用日视图成功；3月至6月及成员个人、签售渠道尚未完整核查。",
-    "X／Instagram 常规追踪未配置。"
+    "FNC 默认12月月历 Internal Error；12月13日备用日视图成功；其他日期及2027年1月至6月尚未完整核查。",
+    "成员个人、签售渠道、Weverse、YouTube 尚未完整核查；X／Instagram 未配置。"
   ],
   "events": [
     {
@@ -1448,6 +1459,48 @@ M724 77C724 76 724 76 724 74C724 73 725 72 725 71C725 71 726 70 726 69C726 68 72
       "city": "雅加达"
     },
     {
+      "id": "2027-01-16-first-track-lucy-busan",
+      "date": "2027-01-16",
+      "time": "18:30",
+      "tz": "KST",
+      "bj": "17:30",
+      "cat": "joint",
+      "title": "2027 First Track #1 [LUCY & N.Flying]",
+      "short": "釜山 First Track LUCY",
+      "city": "釜山",
+      "venue": "BEXCO Auditorium",
+      "ticket": "12月17日北京时间18:00 Ticketlink 开售；R席132,000韩元／S席121,000韩元",
+      "status": "confirmed",
+      "note": "海外购票及库存未核实；来源为开售公告而非购票直达页。",
+      "sources": [
+        {
+          "label": "Ticketlink 官方开售公告",
+          "url": "https://www.ticketlink.co.kr/help/notice/66764"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-17-first-track-redoor-busan",
+      "date": "2027-01-17",
+      "time": "13:30",
+      "tz": "KST",
+      "bj": "12:30",
+      "cat": "joint",
+      "title": "2027 First Track #1 [Redoor & N.Flying]",
+      "short": "釜山 First Track Redoor",
+      "city": "釜山",
+      "venue": "BEXCO Auditorium",
+      "ticket": "12月17日北京时间19:00 Ticketlink 开售；R席132,000韩元／S席121,000韩元",
+      "status": "confirmed",
+      "note": "海外购票及库存未核实；来源为开售公告而非购票直达页。",
+      "sources": [
+        {
+          "label": "Ticketlink 官方开售公告",
+          "url": "https://www.ticketlink.co.kr/help/notice/66765"
+        }
+      ]
+    },
+    {
       "id": "2027-01-31-first-music-station",
       "date": "2027-01-31",
       "time": "",
@@ -1524,9 +1577,10 @@ M724 77C724 76 724 76 724 74C724 73 725 72 725 71C725 71 726 70 726 69C726 68 72
       ]
     }
   ],
-  "last_run_at": "2026-12-11T15:01:19+08:00",
+  "last_run_at": "2026-12-13T14:58:34+08:00",
   "run_status": "partial"
-}</script>
+}
+</script>
 <script>
 const CATS = {
   concert:      { name: "单独演唱会" },
