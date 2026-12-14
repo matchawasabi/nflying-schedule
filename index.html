@@ -1687,7 +1687,7 @@ function renderTop() {
   } else tn.innerHTML = `<div class="label">Next up</div><div class="t">暂无已公布的行程</div>`;
 
   const ticketEnd = addDays(state.today, 7);
-  const tix = sorted(D.events.filter(e => e.cat === "ticket" && live(e) && /^\\d{4}-\\d{2}-\\d{2}$/.test(e.date || "") && e.date >= state.today && e.date <= ticketEnd));
+  const tix = sorted(D.events.filter(e => e.cat === "ticket" && live(e) && /^[0-9]{4}-[0-9]{2}-[0-9]{2}$/.test(e.date || "") && e.date >= state.today && e.date <= ticketEnd));
   document.getElementById("tile-ticket").innerHTML = `<div class="label">Tickets<span class="zh">7 天内票务</span></div>` + (tix.length ? tix.map(e => {
     const tm = timeOf(e);
     return `<div class="tix-item"><div class="t">${esc(e.title)}</div>
