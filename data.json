@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-24T18:17:40+08:00",
-  "updated_label": "2026-11-24 18:17 北京时间",
+  "updated": "2026-12-14T09:20:07+08:00",
+  "updated_label": "2026-12-14 09:20 北京时间",
   "changes": [
     {
       "id": "2027-01-16-first-track-lucy-busan",
@@ -23,7 +23,7 @@
       "text": "12月17日 19:00（北京时间）釜山 First Track：Redoor & N.Flying 场开售"
     }
   ],
-  "changes_note": "补充独立开票提醒：12月17日 LUCY & N.Flying 场18:00开售、Redoor & N.Flying 场19:00开售；两场演出记录保持不变。",
+  "changes_note": "已补入12月17日两场 First Track 开售提醒。部分官方渠道本轮未完成核查，已确认的票务信息以所附 Ticketlink 官方公告为准。",
   "unreadable_sources": [
     "FNC 默认12月月历 Internal Error；12月13日备用日视图成功；其他日期及2027年1月至6月尚未完整核查。",
     "成员个人、签售渠道、Weverse、YouTube 尚未完整核查；X／Instagram 未配置。"
@@ -1289,6 +1289,6 @@
       ]
     }
   ],
-  "last_run_at": "2026-12-13T14:58:34+08:00",
+  "last_run_at": "2026-12-14T09:20:07+08:00",
   "run_status": "partial"
 }
