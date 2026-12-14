@@ -335,8 +335,8 @@ M724 77C724 76 724 76 724 74C724 73 725 72 725 71C725 71 726 70 726 69C726 68 72
 </div>
 
 <script id="nf-data" type="application/json">{
-  "updated": "2026-11-24T18:17:40+08:00",
-  "updated_label": "2026-11-24 18:17 北京时间",
+  "updated": "2026-12-14T09:20:07+08:00",
+  "updated_label": "2026-12-14 09:20 北京时间",
   "changes": [
     {
       "id": "2027-01-16-first-track-lucy-busan",
@@ -359,7 +359,7 @@ M724 77C724 76 724 76 724 74C724 73 725 72 725 71C725 71 726 70 726 69C726 68 72
       "text": "12月17日 19:00（北京时间）釜山 First Track：Redoor & N.Flying 场开售"
     }
   ],
-  "changes_note": "补充独立开票提醒：12月17日 LUCY & N.Flying 场18:00开售、Redoor & N.Flying 场19:00开售；两场演出记录保持不变。",
+  "changes_note": "已补入12月17日两场 First Track 开售提醒。部分官方渠道本轮未完成核查，已确认的票务信息以所附 Ticketlink 官方公告为准。",
   "unreadable_sources": [
     "FNC 默认12月月历 Internal Error；12月13日备用日视图成功；其他日期及2027年1月至6月尚未完整核查。",
     "成员个人、签售渠道、Weverse、YouTube 尚未完整核查；X／Instagram 未配置。"
@@ -1625,7 +1625,7 @@ M724 77C724 76 724 76 724 74C724 73 725 72 725 71C725 71 726 70 726 69C726 68 72
       ]
     }
   ],
-  "last_run_at": "2026-12-13T14:58:34+08:00",
+  "last_run_at": "2026-12-14T09:20:07+08:00",
   "run_status": "partial"
 }</script>
 <script>
@@ -1648,7 +1648,9 @@ const MON = ["JAN","FEB","MAR","APR","MAY","JUN","JUL","AUG","SEP","OCT","NOV","
 const state = { ym: null, data: null, useBJ: true, off: new Set(), offM: new Set(), sel: null, today: null, changeMap: {}, share: false };
 
 function todayBJ() {
-  return new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Shanghai", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+  const parts = new Intl.DateTimeFormat("en-US", { timeZone: "Asia/Shanghai", year: "numeric", month: "2-digit", day: "2-digit" }).formatToParts(new Date());
+  const p = Object.fromEntries(parts.filter(x => x.type !== "literal").map(x => [x.type, x.value]));
+  return `${p.year}-${p.month}-${p.day}`;
 }
 function parse(d) { const [y,m,dd] = d.split("-").map(Number); return new Date(Date.UTC(y, m-1, dd)); }
 function fmt(dt) { return dt.toISOString().slice(0,10); }
@@ -1683,7 +1685,7 @@ function mbPrefix(e) { const ms = membersOf(e); return ms.length ? `<span class=
 
 function renderTop() {
   const D = state.data;
-  document.getElementById("updated").innerHTML = D.run_status === "partial" ? `最近运行 <b>${esc(String(D.last_run_at).slice(0,10))}</b> · 部分核查<br>上次成功核查 ${esc(String(D.updated_label || D.updated).slice(0,10))}` : `更新日期 <b>${esc(String(D.updated_label || D.updated || "").slice(0,10))}</b>`;
+  document.getElementById("updated").innerHTML = `数据更新 <b>${esc(String(D.updated_label || D.updated || "").slice(0,16))}</b> ${D.run_status === "partial" ? '<span class="s">（部分来源未完成核查）</span>' : ""}`;
 
   const nx = sorted(D.events.filter(e => e.date >= state.today && e.cat !== "ticket" && live(e)))[0];
   const tn = document.getElementById("tile-next");
@@ -1695,7 +1697,8 @@ function renderTop() {
       <div class="s row"><span><span class="mono">${md(nx.date)}</span> 周${wd(nx.date)}</span><span>${esc(tm.t)} ${esc(tm.z)}</span>${nx.venue ? `<span>${esc(nx.venue)}</span>` : ""}</div>`;
   } else tn.innerHTML = `<div class="label">Next up</div><div class="t">暂无已公布的行程</div>`;
 
-  const tix = sorted(D.events.filter(e => e.cat === "ticket" && live(e) && e.date >= state.today && diffDays(state.today, e.date) <= 7));
+  const ticketEnd = addDays(state.today, 7);
+  const tix = sorted(D.events.filter(e => e.cat === "ticket" && live(e) && /^\\d{4}-\\d{2}-\\d{2}$/.test(e.date || "") && e.date >= state.today && e.date <= ticketEnd));
   document.getElementById("tile-ticket").innerHTML = `<div class="label">Tickets<span class="zh">7 天内票务</span></div>` + (tix.length ? tix.map(e => {
     const tm = timeOf(e);
     return `<div class="tix-item"><div class="t">${esc(e.title)}</div>
