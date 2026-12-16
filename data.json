@@ -3,17 +3,33 @@
   "updated_label": "2026-12-14 09:20 北京时间",
   "changes": [
     {
-      "id": "2026-12-14-snowball-release",
+      "id": "2026-12-17-ticket-first-track-lucy",
       "kind": "changed",
-      "text": "Snowball 补充官方正式 Special Clip 及发行链接"
+      "text": "补充官方购票直达入口"
+    },
+    {
+      "id": "2027-01-16-first-track-lucy-busan",
+      "kind": "changed",
+      "text": "补充官方购票直达入口"
+    },
+    {
+      "id": "2026-12-17-ticket-first-track-redoor",
+      "kind": "changed",
+      "text": "补充官方购票直达入口"
+    },
+    {
+      "id": "2027-01-17-first-track-redoor-busan",
+      "kind": "changed",
+      "text": "补充官方购票直达入口"
     }
   ],
-  "changes_note": "已核实正式 Special Clip、台北签售及两场开票；其他来源未完整覆盖。",
+  "changes_note": "已复核两场开票及台北签售，补充官方购票入口；其余来源未完整覆盖。",
   "unreadable_sources": [
-    "FNC 默认12月月历：网页工具返回 not accessible；12月19日日视图成功",
-    "2027年1至6月索引查询未获得对应月历完整内容",
-    "YouTube 正式版及预告直读均返回 not accessible；正式版由官方艺人频道索引、FNC 专辑页和 Melon 核实",
-    "其他官方渠道及个人专项未完整核查"
+    "FNC 默认12月月历：not accessible via this tool；12月19日日视图成功",
+    "2027年1—6月索引未获得完整月历",
+    "Ticketlink 商品页正文为空，库存未核实",
+    "日本官网日历正文无信息",
+    "其他个人及签售渠道未完整核查"
   ],
   "events": [
     {
@@ -891,6 +907,10 @@
         {
           "label": "Ticketlink 官方开售公告",
           "url": "https://www.ticketlink.co.kr/help/notice/66764"
+        },
+        {
+          "label": "Ticketlink 官方购票入口",
+          "url": "https://www.ticketlink.co.kr/product/67625"
         }
       ]
     },
@@ -910,6 +930,10 @@
         {
           "label": "Ticketlink 官方开售公告",
           "url": "https://www.ticketlink.co.kr/help/notice/66765"
+        },
+        {
+          "label": "Ticketlink 官方购票入口",
+          "url": "https://www.ticketlink.co.kr/product/67626"
         }
       ]
     },
@@ -1191,6 +1215,10 @@
         {
           "label": "Ticketlink 官方开售公告",
           "url": "https://www.ticketlink.co.kr/help/notice/66764"
+        },
+        {
+          "label": "Ticketlink 官方购票入口",
+          "url": "https://www.ticketlink.co.kr/product/67625"
         }
       ]
     },
@@ -1212,6 +1240,10 @@
         {
           "label": "Ticketlink 官方开售公告",
           "url": "https://www.ticketlink.co.kr/help/notice/66765"
+        },
+        {
+          "label": "Ticketlink 官方购票入口",
+          "url": "https://www.ticketlink.co.kr/product/67626"
         }
       ]
     },
@@ -1292,6 +1324,6 @@
       ]
     }
   ],
-  "last_run_at": "2026-12-15T15:00:00+08:00",
+  "last_run_at": "2026-12-16T14:57:20+08:00",
   "run_status": "partial"
 }
