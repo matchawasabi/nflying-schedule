@@ -1,13 +1,20 @@
 {
-  "updated": "2026-12-14T09:20:07+08:00",
-  "updated_label": "2026-12-14 09:20 北京时间",
-  "changes": [],
-  "changes_note": "本次已复核两场釜山开票公告及台北签售合照，未发现已核实变动；其他来源覆盖不完整。",
+  "updated": "2026-12-17T16:48:00+08:00",
+  "updated_label": "2026-12-17 16:48 北京时间",
+  "changes": [
+    {
+      "id": "2027-01-24-shanghai-fanmeeting",
+      "kind": "new",
+      "text": "新增：2027年1月24日 N.Flying「飞行日志」上海见面会；官方已公布日期和城市，时间、场馆及票务待后续公告。"
+    }
+  ],
+  "changes_note": "补录官方账号已公布的2027年1月24日上海见面会；本次其余来源未完成全面核查，既有未核实记录予以保留。",
   "unreadable_sources": [
     "FNC 默认12月月历：not accessible via this tool；日视图成功",
     "2027年1—6月月历索引未取得完整网格",
     "日本官网日历未返回行程内容",
-    "成员及签售主办方、Weverse 未完成核查"
+    "成员及签售主办方、Weverse 未完成核查",
+    "本次补录上海见面会后，FNC 月历未来月份逐日覆盖、成员个人行程及签售主办方专项仍未完成"
   ],
   "events": [
     {
@@ -916,42 +923,6 @@
       ]
     },
     {
-      "id": "2026-12-19-taipei-fs",
-      "date": "2026-12-19",
-      "time": "19:00",
-      "tz": "当地",
-      "bj": "19:00",
-      "cat": "sign_offline",
-      "title": "9th Mini [Still] 发售纪念线下签售会（台北）",
-      "short": "台北线下签售",
-      "city": "台北",
-      "ticket": "K-MONSTAR 台湾站，应募专辑 NT$650。下单后须在应募期间内另填 Google 报名表。",
-      "status": "confirmed",
-      "note": "主办中文及韩文公告写12月2日23:59（台北／北京时间），英文公告写韩国时间23:59，即台北／北京时间22:59。稳妥起见，建议在22:59前完成下单和填表。12月4日17:00（台北／北京时间）后个别通知中签者。具体场地及实时库存未核实。",
-      "sources": [
-        {
-          "label": "FNC 官方日历 12/19",
-          "url": "https://www.fncent.com/?admin_select_mc_id=&admin_select_mc_id_cate=&bid=schedule&day=19&m=bbs&mod=list&month=12&r=NFLYING&year=2026"
-        },
-        {
-          "label": "K-MONSTAR 台湾官方应募页",
-          "url": "https://www.kmonstar.com.tw/products/%E6%87%89%E5%8B%9F-261219-nflying-9th-mini-album-still-%E5%B0%88%E8%BC%AF%E7%99%BC%E8%A1%8C%E7%B4%80%E5%BF%B5%E7%B0%BD%E5%90%8D%E6%9C%83-in-taipei"
-        },
-        {
-          "label": "K-MONSTAR 指定报名表",
-          "url": "https://forms.gle/BN2dt6DG7jp9DGG16"
-        },
-        {
-          "label": "K-MONSTAR 中文公告",
-          "url": "https://x.com/KMONSTAR_GLOBAL/status/2125831939449933911"
-        },
-        {
-          "label": "K-MONSTAR 英文公告",
-          "url": "https://x.com/KMONSTAR_GLOBAL/status/2125831950707642639"
-        }
-      ]
-    },
-    {
       "id": "2026-12-19-taipei-polaroid",
       "date": "2026-12-19",
       "time": "",
@@ -984,6 +955,42 @@
         {
           "label": "N.Flying 官方账号转发（公开索引）",
           "url": "https://teapawt.org/NFlyingofficial"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-taipei-fs",
+      "date": "2026-12-19",
+      "time": "19:00",
+      "tz": "当地",
+      "bj": "19:00",
+      "cat": "sign_offline",
+      "title": "9th Mini [Still] 发售纪念线下签售会（台北）",
+      "short": "台北线下签售",
+      "city": "台北",
+      "ticket": "K-MONSTAR 台湾站，应募专辑 NT$650。下单后须在应募期间内另填 Google 报名表。",
+      "status": "confirmed",
+      "note": "主办中文及韩文公告写12月2日23:59（台北／北京时间），英文公告写韩国时间23:59，即台北／北京时间22:59。稳妥起见，建议在22:59前完成下单和填表。12月4日17:00（台北／北京时间）后个别通知中签者。具体场地及实时库存未核实。",
+      "sources": [
+        {
+          "label": "FNC 官方日历 12/19",
+          "url": "https://www.fncent.com/?admin_select_mc_id=&admin_select_mc_id_cate=&bid=schedule&day=19&m=bbs&mod=list&month=12&r=NFLYING&year=2026"
+        },
+        {
+          "label": "K-MONSTAR 台湾官方应募页",
+          "url": "https://www.kmonstar.com.tw/products/%E6%87%89%E5%8B%9F-261219-nflying-9th-mini-album-still-%E5%B0%88%E8%BC%AF%E7%99%BC%E8%A1%8C%E7%B4%80%E5%BF%B5%E7%B0%BD%E5%90%8D%E6%9C%83-in-taipei"
+        },
+        {
+          "label": "K-MONSTAR 指定报名表",
+          "url": "https://forms.gle/BN2dt6DG7jp9DGG16"
+        },
+        {
+          "label": "K-MONSTAR 中文公告",
+          "url": "https://x.com/KMONSTAR_GLOBAL/status/2125831939449933911"
+        },
+        {
+          "label": "K-MONSTAR 英文公告",
+          "url": "https://x.com/KMONSTAR_GLOBAL/status/2125831950707642639"
         }
       ]
     },
@@ -1226,6 +1233,29 @@
       ]
     },
     {
+      "id": "2027-01-24-shanghai-fanmeeting",
+      "date": "2027-01-24",
+      "time": "",
+      "tz": "",
+      "bj": "",
+      "cat": "other",
+      "title": "2027 N.Flying FAN MEETING「飞行日志」in SHANGHAI",
+      "short": "上海见面会",
+      "city": "上海",
+      "status": "confirmed",
+      "note": "官方已公布日期及城市；具体时间、场馆、票务及主办执行信息待后续公告。",
+      "sources": [
+        {
+          "label": "N.Flying 官方账号公告（公开索引镜像，原帖短链）",
+          "url": "https://t.co/ZAR9DvwkgF"
+        },
+        {
+          "label": "活动主办方时拓霖可文化官方账号公告",
+          "url": "https://weibo.com/2/detail/5376449"
+        }
+      ]
+    },
+    {
       "id": "2027-01-31-first-music-station",
       "date": "2027-01-31",
       "time": "",
@@ -1302,6 +1332,6 @@
       ]
     }
   ],
-  "last_run_at": "2026-12-17T14:58:43+08:00",
+  "last_run_at": "2026-12-17T16:48:00+08:00",
   "run_status": "partial"
 }
