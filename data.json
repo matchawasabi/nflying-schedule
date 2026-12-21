@@ -3,18 +3,31 @@
   "updated_label": "2026-12-17 16:48 北京时间",
   "changes": [
     {
-      "id": "2027-01-24-shanghai-fanmeeting",
-      "kind": "new",
-      "text": "新增：2027年1月24日 N.Flying「飞行日志」上海见面会；官方已公布日期和城市，时间、场馆及票务待后续公告。"
+      "id": "2026-12-24-snowball",
+      "kind": "changed",
+      "text": "12-24 首尔 Snowball：补充现场周边销售时间（北京时间 14:00–18:00），开演时间不变。"
+    },
+    {
+      "id": "2026-12-25-snowball",
+      "kind": "changed",
+      "text": "12-25 首尔 Snowball：补充现场周边销售时间（北京时间 11:30–15:30），开演时间不变。"
+    },
+    {
+      "id": "2026-12-26-snowball",
+      "kind": "changed",
+      "text": "12-26 首尔 Snowball：补充现场周边销售时间（北京时间 11:00–14:30），开演时间不变。"
     }
   ],
-  "changes_note": "补录官方账号已公布的2027年1月24日上海见面会；本次其余来源未完成全面核查，既有未核实记录予以保留。",
+  "changes_note": "本次部分核查：未发现可确认的新活动或取消；补充12月24–26日首尔 Snowball 官方现场周边销售安排。1月24日上海见面会日期与城市再次核实，正式售票、场馆及开演时间仍待确认。保留原有行程及上次数据更新时间。",
   "unreadable_sources": [
-    "FNC 默认12月月历：not accessible via this tool；日视图成功",
-    "2027年1—6月月历索引未取得完整网格",
-    "日本官网日历未返回行程内容",
-    "成员及签售主办方、Weverse 未完成核查",
-    "本次补录上海见面会后，FNC 月历未来月份逐日覆盖、成员个人行程及签售主办方专项仍未完成"
+    "FNC 2026年12月默认月历及12月21日日视图：web open 返回 not accessible via this tool；本次仅用官方公开搜索索引补查2026年12月至2027年6月（12月、1月有部分具体日期，2–6月无可信完整网格）",
+    "FNC /NFLYING/b/news/：Please prove that you are human；GLOBAL 页面缓存10个月，无法用于当前完整核查；KOREA 公告可读",
+    "日本官网日历直读为2026年7月旧缓存，索引显示2026年12月但无具体活动；首页可读",
+    "上海原始微博及新浪备用链接 web open 返回 not accessible via this tool；主办方12月16日福利公告可读；官方售票平台未查到可信条目，不代表尚未开售",
+    "Weverse notice、YouTube 正式视频直链、KREAM：web open 返回 not accessible via this tool；YouTube 官方频道和正式视频有公开索引",
+    "Ticketlink 两条购票页无可读行（开售公告可读）；SEOULCon 页面要求 JavaScript",
+    "SOUNDWAVE、FNC STORE、Hello Live、Dear My Muse、Whosfan 有部分官方条目；Mini Record、Withmuu、Ktown4u 等仅完成索引查询，未取得新活动官方详情；五成员专项检索未获完整覆盖；X/Instagram 未调用（按规则禁用）",
+    "FNC 2027年3月6日日视图不 accessible via this tool；SOUNDWAVE 中奖公告及 FNC STORE 商品页可读，仅核实已有活动"
   ],
   "events": [
     {
@@ -1036,10 +1049,15 @@
         {
           "label": "Newspim 10/29",
           "url": "https://www.newspim.com/news/view/20261029000183"
+        },
+        {
+          "label": "FNC 官方现场周边销售公告（12月18日）",
+          "url": "https://www.fncent.com/?bid=korea&cat=2&m=bbs&mod=view&r=NFLYING&uid=67174"
         }
       ],
       "short": "首尔 Snowball",
-      "city": "首尔"
+      "city": "首尔",
+      "note": "官方现场周边销售：北京时间 14:00–18:00，场馆室外 MD 展位；库存未核实，可能提前售罄。"
     },
     {
       "id": "2026-12-25-snowball",
@@ -1064,10 +1082,15 @@
         {
           "label": "Newspim 10/29",
           "url": "https://www.newspim.com/news/view/20261029000183"
+        },
+        {
+          "label": "FNC 官方现场周边销售公告（12月18日）",
+          "url": "https://www.fncent.com/?bid=korea&cat=2&m=bbs&mod=view&r=NFLYING&uid=67174"
         }
       ],
       "short": "首尔 Snowball",
-      "city": "首尔"
+      "city": "首尔",
+      "note": "官方现场周边销售：北京时间 11:30–15:30，场馆室外 MD 展位；库存未核实，可能提前售罄。"
     },
     {
       "id": "2026-12-26-snowball",
@@ -1092,10 +1115,15 @@
         {
           "label": "Newspim 10/29",
           "url": "https://www.newspim.com/news/view/20261029000183"
+        },
+        {
+          "label": "FNC 官方现场周边销售公告（12月18日）",
+          "url": "https://www.fncent.com/?bid=korea&cat=2&m=bbs&mod=view&r=NFLYING&uid=67174"
         }
       ],
       "short": "首尔 Snowball",
-      "city": "首尔"
+      "city": "首尔",
+      "note": "官方现场周边销售：北京时间 11:00–14:30，场馆室外 MD 展位；库存未核实，可能提前售罄。"
     },
     {
       "id": "2026-12-31-billboard-countdown",
@@ -1332,6 +1360,6 @@
       ]
     }
   ],
-  "last_run_at": "2026-12-17T16:48:00+08:00",
+  "last_run_at": "2026-12-21T10:19:28.942+08:00",
   "run_status": "partial"
 }
