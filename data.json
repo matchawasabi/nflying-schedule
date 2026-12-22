@@ -3,22 +3,17 @@
   "updated_label": "2026-12-17 16:48 北京时间",
   "changes": [
     {
-      "id": "2026-12-24-snowball",
+      "id": "2027-01-24-shanghai-fanmeeting",
       "kind": "changed",
-      "text": "12-24 首尔 Snowball：补充现场周边销售时间（北京时间 14:00–18:00），开演时间不变。"
+      "text": "上海《飞行日志》公布开演时间、官方售票渠道及票价"
     },
     {
-      "id": "2026-12-25-snowball",
-      "kind": "changed",
-      "text": "12-25 首尔 Snowball：补充现场周边销售时间（北京时间 11:30–15:30），开演时间不变。"
-    },
-    {
-      "id": "2026-12-26-snowball",
-      "kind": "changed",
-      "text": "12-26 首尔 Snowball：补充现场周边销售时间（北京时间 11:00–14:30），开演时间不变。"
+      "id": "2027-01-08-surabaya",
+      "kind": "cancelled",
+      "text": "FNC 确认取消 1 月 8 日泗水场；雅加达条目不变"
     }
   ],
-  "changes_note": "本次部分核查：未发现可确认的新活动或取消；补充12月24–26日首尔 Snowball 官方现场周边销售安排。1月24日上海见面会日期与城市再次核实，正式售票、场馆及开演时间仍待确认。保留原有行程及上次数据更新时间。",
+  "changes_note": "本次仅专项核实上海见面会及泗水取消公告；保留上次完整核查时间，未全面复查其他来源。",
   "unreadable_sources": [
     "FNC 2026年12月默认月历及12月21日日视图：web open 返回 not accessible via this tool；本次仅用官方公开搜索索引补查2026年12月至2027年6月（12月、1月有部分具体日期，2–6月无可信完整网格）",
     "FNC /NFLYING/b/news/：Please prove that you are human；GLOBAL 页面缓存10个月，无法用于当前完整核查；KOREA 公告可读",
@@ -1163,9 +1158,12 @@
       "cat": "concert",
       "title": "2027 N.Flying LIVE '&CON5 : into REM' IN SURABAYA",
       "venue": "JAWA POS ARENA（泗水）",
-      "ticket": "11/9 14:00（当地）开票，nflyingsurabaya2027.com；COCKPIT、CLOUD 9 各 3,200,000，RUNWAY SOUND CHECK、RUNWAY HI TOUCH 各 2,800,000，SKYLINE 1,900,000，HORIZON 1,200,000（印尼盾）",
-      "status": "confirmed",
+      "status": "cancelled",
       "sources": [
+        {
+          "label": "FNC 官方取消及退款公告",
+          "url": "https://fncent.com/b/notice/67180"
+        },
         {
           "label": "FNC 官网公告 泗水场",
           "url": "https://www.fncent.com/?m=bbs&bid=korea&mod=view&r=NFLYING&cat=2&uid=66722"
@@ -1180,7 +1178,8 @@
         }
       ],
       "short": "泗水 &CON5",
-      "city": "泗水"
+      "city": "泗水",
+      "note": "FNC 于 12 月 21 日确认本场取消。已购票由 LOKET 全额退款：信用卡或借记卡在 30 个工作日内原路退回；现金支付须填写 LOKET 另发的表单，退款在 5–14 个工作日内汇至所填账户。"
     },
     {
       "id": "2027-01-10-jakarta",
@@ -1263,16 +1262,24 @@
     {
       "id": "2027-01-24-shanghai-fanmeeting",
       "date": "2027-01-24",
-      "time": "",
-      "tz": "",
-      "bj": "",
+      "time": "18:00",
+      "tz": "北京",
+      "bj": "18:00",
       "cat": "other",
       "title": "2027 N.Flying FAN MEETING「飞行日志」in SHANGHAI",
       "short": "上海见面会",
       "city": "上海",
       "status": "confirmed",
-      "note": "官方已公布日期及城市；具体时间、场馆、票务及主办执行信息待后续公告。",
+      "note": "大麦国际项目页列明 1 月 24 日 18:00（当地时间）；实名购票，部分护照受限，未满 18 周岁谢绝入场。价格与购票规则以平台为准，余票未核实。",
       "sources": [
+        {
+          "label": "大麦国际 MAISEAT 官方购票页",
+          "url": "https://www.maiseat.com/zh-CN/shows/19079"
+        },
+        {
+          "label": "N.Flying 艺人开售公告（微博转载）",
+          "url": "https://www.sina.cn/media/5543371900"
+        },
         {
           "label": "N.Flying 官方账号公告（公开索引镜像，原帖短链）",
           "url": "https://t.co/ZAR9DvwkgF"
@@ -1281,7 +1288,9 @@
           "label": "活动主办方时拓霖可文化官方账号（上海场福利公告）",
           "url": "https://weibo.com/2/detail/5376837807247001"
         }
-      ]
+      ],
+      "venue": "非公开场地（具体地点待公布）",
+      "ticket": "12 月 22 日 18:00（北京时间）开售，飞猪／大麦国际 MAISEAT；票面价 ¥688／¥1,188／¥1,688。"
     },
     {
       "id": "2027-01-31-first-music-station",
@@ -1360,6 +1369,6 @@
       ]
     }
   ],
-  "last_run_at": "2026-12-21T10:19:28.942+08:00",
+  "last_run_at": "2026-12-22T19:28:49+08:00",
   "run_status": "partial"
 }
