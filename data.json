@@ -3,26 +3,39 @@
   "updated_label": "2026-12-17 16:48 北京时间",
   "changes": [
     {
-      "id": "2027-01-24-shanghai-fanmeeting",
+      "id": "2026-12-31-billboard-countdown",
       "kind": "changed",
-      "text": "上海《飞行日志》公布开演时间、官方售票渠道及票价"
+      "text": "12月31日 20:35 Billboard 跨年登台"
     },
     {
-      "id": "2027-01-08-surabaya",
-      "kind": "cancelled",
-      "text": "FNC 确认取消 1 月 8 日泗水场；雅加达条目不变"
+      "id": "2026-12-27-gift-ost-part7",
+      "kind": "new",
+      "text": "12月27日 17:00 《Gift》OST Part.7《불꽃놀이》（烟花）发行"
+    },
+    {
+      "id": "2026-12-16-fm-group-open",
+      "kind": "new",
+      "text": "12月16日 20:00 站子团票 上海FM开团（历史补录）"
+    },
+    {
+      "id": "2026-12-17-fm-group-extra",
+      "kind": "new",
+      "text": "12月17日 20:00 站子团票 上海FM 1688档追加及余票释放（历史补录）"
+    },
+    {
+      "id": "2026-12-22-fm-group-end",
+      "kind": "new",
+      "text": "12月22日 24:00 站子团票 上海FM截团（历史补录）"
+    },
+    {
+      "id": "2026-12-22-fm-sale",
+      "kind": "new",
+      "text": "12月22日 18:00 上海FM官方开票（历史补录）"
     }
   ],
-  "changes_note": "本次仅专项核实上海见面会及泗水取消公告；保留上次完整核查时间，未全面复查其他来源。",
+  "changes_note": "补发12月23日漏写的发行与跨年登台时间，补录上海场票务历史。",
   "unreadable_sources": [
-    "FNC 2026年12月默认月历及12月21日日视图：web open 返回 not accessible via this tool；本次仅用官方公开搜索索引补查2026年12月至2027年6月（12月、1月有部分具体日期，2–6月无可信完整网格）",
-    "FNC /NFLYING/b/news/：Please prove that you are human；GLOBAL 页面缓存10个月，无法用于当前完整核查；KOREA 公告可读",
-    "日本官网日历直读为2026年7月旧缓存，索引显示2026年12月但无具体活动；首页可读",
-    "上海原始微博及新浪备用链接 web open 返回 not accessible via this tool；主办方12月16日福利公告可读；官方售票平台未查到可信条目，不代表尚未开售",
-    "Weverse notice、YouTube 正式视频直链、KREAM：web open 返回 not accessible via this tool；YouTube 官方频道和正式视频有公开索引",
-    "Ticketlink 两条购票页无可读行（开售公告可读）；SEOULCon 页面要求 JavaScript",
-    "SOUNDWAVE、FNC STORE、Hello Live、Dear My Muse、Whosfan 有部分官方条目；Mini Record、Withmuu、Ktown4u 等仅完成索引查询，未取得新活动官方详情；五成员专项检索未获完整覆盖；X/Instagram 未调用（按规则禁用）",
-    "FNC 2027年3月6日日视图不 accessible via this tool；SOUNDWAVE 中奖公告及 FNC STORE 商品页可读，仅核实已有活动"
+    "本次仅补核漏写项目，未全量核查。FNC 默认月历及 MAISEAT 详情直读不可用，使用官方索引、日视图、站子公告与已有数据。"
   ],
   "events": [
     {
@@ -885,6 +898,30 @@
       ]
     },
     {
+      "id": "2026-12-16-fm-group-open",
+      "date": "2026-12-16",
+      "time": "20:00",
+      "tz": "北京",
+      "bj": "20:00",
+      "cat": "ticket",
+      "title": "站子团票 上海FM开团",
+      "short": "站子团票 上海FM开团",
+      "venue": "线上",
+      "status": "confirmed",
+      "note": "1月24日上海《飞行日志》，NFlying粉丝团等六站联合团票，已结束。需符合超话、关注和购买记录审核要求。12月22日24:00即23日零点。",
+      "ticket": "团票价 668 / 1150 / 1634 元",
+      "sources": [
+        {
+          "label": "六站联合公告",
+          "url": "https://m.weibo.cn/2/detail/5376692573178194"
+        },
+        {
+          "label": "NFlying粉丝团含追加公告",
+          "url": "https://www.sina.cn/media/5543371900"
+        }
+      ]
+    },
+    {
       "id": "2026-12-17-ticket-first-track-lucy",
       "date": "2026-12-17",
       "time": "18:00",
@@ -927,6 +964,30 @@
         {
           "label": "Ticketlink 官方购票入口",
           "url": "https://www.ticketlink.co.kr/product/67626"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-fm-group-extra",
+      "date": "2026-12-17",
+      "time": "20:00",
+      "tz": "北京",
+      "bj": "20:00",
+      "cat": "ticket",
+      "title": "站子团票 上海FM 1688档追加及余票释放",
+      "short": "站子团票 上海FM 1688档追加及余票释放",
+      "venue": "线上",
+      "status": "confirmed",
+      "note": "1月24日上海《飞行日志》，NFlying粉丝团等六站联合团票，已结束。需符合超话、关注和购买记录审核要求。12月22日24:00即23日零点。",
+      "ticket": "团票价 668 / 1150 / 1634 元",
+      "sources": [
+        {
+          "label": "六站联合公告",
+          "url": "https://m.weibo.cn/2/detail/5376692573178194"
+        },
+        {
+          "label": "NFlying粉丝团含追加公告",
+          "url": "https://www.sina.cn/media/5543371900"
         }
       ]
     },
@@ -999,6 +1060,54 @@
         {
           "label": "K-MONSTAR 英文公告",
           "url": "https://x.com/KMONSTAR_GLOBAL/status/2125831950707642639"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-fm-sale",
+      "date": "2026-12-22",
+      "time": "18:00",
+      "tz": "北京",
+      "bj": "18:00",
+      "cat": "ticket",
+      "title": "上海FM官方开票",
+      "short": "上海FM官方开票",
+      "venue": "线上",
+      "status": "confirmed",
+      "note": "1月24日上海《飞行日志》，大麦国际 MAISEAT，余票未核实。",
+      "ticket": "688 / 1188 / 1688 元",
+      "sources": [
+        {
+          "label": "大麦国际",
+          "url": "https://www.sina.cn/media/4028168830"
+        },
+        {
+          "label": "MAISEAT",
+          "url": "https://www.maiseat.com/zh-CN/shows/19079"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-fm-group-end",
+      "date": "2026-12-22",
+      "time": "24:00",
+      "tz": "北京",
+      "bj": "24:00",
+      "cat": "ticket",
+      "title": "站子团票 上海FM截团",
+      "short": "站子团票 上海FM截团",
+      "venue": "线上",
+      "status": "confirmed",
+      "note": "1月24日上海《飞行日志》，NFlying粉丝团等六站联合团票，已结束。需符合超话、关注和购买记录审核要求。12月22日24:00即23日零点。",
+      "ticket": "团票价 668 / 1150 / 1634 元",
+      "sources": [
+        {
+          "label": "六站联合公告",
+          "url": "https://m.weibo.cn/2/detail/5376692573178194"
+        },
+        {
+          "label": "NFlying粉丝团含追加公告",
+          "url": "https://www.sina.cn/media/5543371900"
         }
       ]
     },
@@ -1121,11 +1230,35 @@
       "note": "官方现场周边销售：北京时间 11:00–14:30，场馆室外 MD 展位；库存未核实，可能提前售罄。"
     },
     {
+      "id": "2026-12-27-gift-ost-part7",
+      "date": "2026-12-27",
+      "time": "18:00",
+      "tz": "KST",
+      "bj": "17:00",
+      "cat": "release",
+      "title": "《Gift》OST Part.7《불꽃놀이》（烟花）发行",
+      "short": "Gift OST 烟花",
+      "venue": "线上",
+      "status": "confirmed",
+      "note": "N.Flying 演唱，李承协、柳会胜主唱。",
+      "ticket": "",
+      "sources": [
+        {
+          "label": "Entersia 引述 FNC",
+          "url": "https://entersia.net/View.aspx?No=4367530"
+        },
+        {
+          "label": "Newspim",
+          "url": "https://www.newspim.com/news/view/20261221001056"
+        }
+      ]
+    },
+    {
       "id": "2026-12-31-billboard-countdown",
       "date": "2026-12-31",
-      "time": "",
+      "time": "21:35",
       "tz": "KST",
-      "bj": "",
+      "bj": "20:35",
       "cat": "joint",
       "title": "Billboard Korea NIGHT : COUNTDOWN",
       "short": "Billboard 跨年夜",
@@ -1133,7 +1266,7 @@
       "venue": "DDP 아트홀 1관（首尔）",
       "ticket": "KREAM：₩77,000（站席）；11月16日13:00（北京时间；韩国时间14:00）开售，截止时间未核实。",
       "status": "confirmed",
-      "note": "活动于12月31日18:00至次日02:00（北京时间；韩国时间19:00至03:00）举行。该时间为活动整体时段，N.Flying 单独登台时间未公布。",
+      "note": "N.Flying 北京时间20:35登台。活动整体时段为北京时间18:00至次日02:00。",
       "sources": [
         {
           "label": "FNC 官方日历 12/31",
@@ -1146,6 +1279,10 @@
         {
           "label": "SEOULCon 官方活动页",
           "url": "https://seoul-con.com/en/day3/163"
+        },
+        {
+          "label": "FNC 官方日历索引",
+          "url": "https://fncent.com/NFLYING/b/schedule/"
         }
       ]
     },
@@ -1369,6 +1506,6 @@
       ]
     }
   ],
-  "last_run_at": "2026-12-22T19:28:49+08:00",
+  "last_run_at": "2026-12-24T10:06:07+08:00",
   "run_status": "partial"
 }
