@@ -2,9 +2,9 @@
   "updated": "2026-12-17T16:48:00+08:00",
   "updated_label": "2026-12-17 16:48 北京时间",
   "changes": [],
-  "changes_note": "本次部分核查：FNC 官方公告复核12月25、26日演出；艺人及大麦官方微博复核上海开票，六站团票原帖复核截止。未证实变动，其他来源尚未完成核查。",
+  "changes_note": "本次部分核查：FNC 圣诞演唱会公告及大麦上海开票公告复核一致，未证实变动；其余来源尚未完成核查。",
   "unreadable_sources": [
-    "FNC 12月月历及25日日视图、大麦项目页直读：URL is not accessible via this tool；官方索引及微博可读。其他月份和渠道尚未完成核查。"
+    "FNC 12月月历及26日日视图直读：URL is not accessible via this tool；其余月份及渠道尚未完成核查。"
   ],
   "events": [
     {
@@ -730,6 +730,6 @@
       ]
     }
   ],
-  "last_run_at": "2026-12-25T14:58:01+08:00",
+  "last_run_at": "2026-12-26T15:00:40+08:00",
   "run_status": "partial"
 }
