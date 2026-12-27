@@ -1,49 +1,18 @@
 {
   "updated": "2026-12-17T16:48:00+08:00",
   "updated_label": "2026-12-17 16:48 北京时间",
-  "changes": [],
-  "changes_note": "本次部分核查：FNC 圣诞演唱会公告及大麦上海开票公告复核一致，未证实变动；其余来源尚未完成核查。",
+  "changes": [
+    {
+      "id": "2027-01-31-first-music-station",
+      "kind": "changed",
+      "text": "补充最终阵容及时间表公布节点"
+    }
+  ],
+  "changes_note": "部分核查：确认2027年6月首尔 KSPO DOME 举办 &CON6，具体日期未公布，暂不占用日历日期。补充 FIRST MUSIC STATION 公告节点。",
   "unreadable_sources": [
-    "FNC 12月月历及26日日视图直读：URL is not accessible via this tool；其余月份及渠道尚未完成核查。"
+    "FNC 12月默认月历：URL is not accessible via this tool；31日日视图成功；其他月份及渠道尚未完整核查。"
   ],
   "events": [
-    {
-      "id": "2026-12-12-kingdom",
-      "date": "2026-12-12",
-      "time": "16:00",
-      "tz": "JST",
-      "bj": "15:00",
-      "cat": "joint",
-      "title": "2026 FNC KINGDOM – THE FLOATING BAZAAR –",
-      "venue": "ぴあアリーナMM（横滨）",
-      "ticket": "15:00 开场；一般发售 11/12 19:00 JST",
-      "status": "confirmed",
-      "sources": [
-        {
-          "label": "日本官网公告",
-          "url": "https://nflying-official.jp/news/detail/900"
-        },
-        {
-          "label": "FNC 官网日历",
-          "url": "https://www.fncent.com/NFLYING/b/schedule"
-        },
-        {
-          "label": "日本官网 11/27 周边公告",
-          "url": "https://nflying-official.jp/news/detail/906"
-        },
-        {
-          "label": "日本官网会员抽选及粉丝信公告",
-          "url": "https://nflying-official.jp/news/detail/909"
-        },
-        {
-          "label": "日本官网联名餐饮公告",
-          "url": "https://nflying-official.jp/news/detail/910"
-        }
-      ],
-      "short": "横滨 FNC KINGDOM",
-      "city": "横滨",
-      "note": "场外周边销售北京时间10:00–15:00，仅现金，无票亦可购买，演出结束后不售。 有效 N.Fia JAPAN 会员可在场外粉丝俱乐部展位（北京时间 10:00–15:00）用手机扫描现场二维码，每账号每天抽一次。N.Flying 每天抽 10 人参加散场后的见面会；中奖者须开演前到展位由工作人员兑换，不要自行按兑换键。无演出门票也可到场外展位；粉丝信收至开演前。 日本官网12月10日公布联名餐饮：N.Flying 口袋三明治及红莓饮料各800日元，随机杯垫；场外饮料北京时间10:00–21:00（最后点单20:00），仅现金。"
-    },
     {
       "id": "2026-12-13-kingdom",
       "date": "2026-12-13",
@@ -666,7 +635,7 @@
       "venue": "KINTEX",
       "ticket": "NOL：单日票115,000韩元，双日票165,000韩元；库存未核实。",
       "status": "confirmed",
-      "note": "FNC 确认1月31日参加，具体登台时间未公布。",
+      "note": "FNC 确认1月31日参加，具体登台时间未公布。 主办方公告公开索引及中文首站转发均显示：12月30日17:00公布最终阵容，1月4日17:00公布时间表（北京时间）。",
       "sources": [
         {
           "label": "FNC 官方日历",
@@ -675,6 +644,14 @@
         {
           "label": "NOL 官方售票",
           "url": "https://nol.yanolja.com/ticket/products/26016908"
+        },
+        {
+          "label": "主办方账号公开索引",
+          "url": "https://www.sotwe.com/1stmusicstation"
+        },
+        {
+          "label": "中文首站转发",
+          "url": "https://www.sina.cn/news/detail/5377527466164865.html"
         }
       ]
     },
@@ -730,6 +707,6 @@
       ]
     }
   ],
-  "last_run_at": "2026-12-26T15:00:40+08:00",
+  "last_run_at": "2026-12-27T15:02:10+08:00",
   "run_status": "partial"
 }
